@@ -493,11 +493,69 @@ if age >= 18:
 else:
     print("you are too young to drive")
 
+# Multiple Levels of Nesting
+score = 80
+attendance = 90
+submitted = True
+if score >= 60:
+    if attendance >= 80:
+        if submitted:
+            print("Pass with good standing")
+        else:
+            print("Pass but missing assignment")
+    else:
+        print("Pass but low attendance")
+else:
+    print("D0 hard work")
 
+# Nested if VS Logical operators
+temparature = 25
+is_sunny = True
+if temparature > 20:
+    if is_sunny:
+        print("Perfect beach weather!")
 
+temparature = 100
+is_sunny = True
+if temparature > 100 and is_sunny:
+    print("Perfect Beach Weather")
 
+# Login
+username = "Emil"
+password = "python123"
+is_active = True
+if username:
+    if password:
+        if is_active:
+            print("login successful")
+        else:
+            print("Acount is not active")
+    else:
+        print("password required")
+else:
+    print("username required")
 
+# Grade calculation
+score = 92
+extra_credit = 5
+if score >= 90:
+    if extra_credit > 0:
+        print("A+ grade")
+    else:
+        print("A grade")
+elif score >= 80:
+    print("B grade")
+else:
+    print("C grade or below")
 
+i = 13
+if(i == 13):
+    if(i<15):
+        print("i is smaller than 15")
+    if(i<12):
+        print("i is smaller than 12 too")
+    else:
+        print("i is greater than 12 and smaller than 15")
 
 
 
