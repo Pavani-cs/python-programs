@@ -557,12 +557,131 @@ if(i == 13):
     else:
         print("i is greater than 12 and smaller than 15")
 
+# software deployment
+review_approved = True
+tests_passed = True
+if review_approved:
+    if tests_passed:
+        print("Deployment successful")
+    else:
+        print("Deployment blocked: tests failed")
+else:
+    print("Deployment blocked:review pending")
 
+# server monitoring
+server_online = True
+cpu_usage = 85
+if server_online:
+    if cpu_usage > 80:
+        print("high CPU")
+    else:
+        print("normal")
+else:
+    print("server offline")   
 
+# IT support ticket
+ticket_open = True
+priority = "high"
+if ticket_open:
+    if priority == "high":
+        print("Urgent support")
+    else:
+        print("Normal suppport")
+else:
+    print("Ticket closed") 
+    
+ # Employee access
+employee_logged = True
+role = "admin"
+if employee_logged:
+    if role == "admin":
+        print("admin access")
+    else:
+        print("limited access")
+else:
+    print("login required")
+    
+# student scholarship eligibility
+attendance = 90
+marks = 80
+financial_need = True
+if attendance >= 75:
+    if marks >= 90:
+        print("excellent scholarship eligible")
+    elif marks >= 80:
+        print("scholarship eligible")
+    elif marks >= 50:
+        if financial_need:
+            print("scholarship eligible based on financial need")
+        else:
+            print("financial eligible not satisfied")
+    else:
+        print("not eligible - low marks")
+else:
+    print("not eligible - Attendance below 75%")
 
+# software deployemnt approval
+code_submitted = True
+test_passed = False
+manager_approval = True
+if code_submitted:
+    if test_passed:  
+        if manager_approval:
+            print("deployment successful")
+        else:
+            print("waiting for approval")
+    else:
+        print("deployment rejected")
+else:
+    print("cannot deploy")
 
+# shopping item availability
+stock = int(input("enter stock : "))
+if stock > 0:
+    choice = input("Do you want to buy? (yes/no):")
+    if choice == "yes":
+        print("order placed")
+    else:
+        print("order cancelled")
+elif stock == 0:
+    print("out of stock")
+else:
+    print("Invalid stock quantity")
 
+# Exam Result
+marks = int(input("enter marks : "))
+if marks >= 35:
+    practical = input(" Is practical exam  completed ? (yes/no):")
+    if practical == "yes":
+        print("pass")
+    else:
+        print("Practical exam pending")
+elif marks >= 0:
+    print("fail")
+else:
+    print("Invalid marks")
 
+num = int(input("Enter num:"))
+result = "positive" if num > 0 else "negative" if num < 0 else "zero"
+print(result)
+
+age = int(input("enter age:"))
+print("adult") if age >= 18 else print("Teenager") if age >=13 else print("child")
+
+num1 = int(input("enter num1:"))
+num2 = int(input("enter num2:"))
+result = "first greater" if num1 > num2 else ("second greater" if num2 > num1 else "both are equal") 
+print(result)
+
+username = input("Enter username:")
+password = input("enter password:")
+result = "Login successful" if username == "pavani" and password == "1234" else "Invalid username" if username != "pavani" else "invalid password"
+print(result)
+
+# Employee performance
+performance = int(input("enter performance:"))
+result = ("excellent" if performance >= 90 else "good" if performance >= 75 else "average" if performance >= 50 else "poor")
+print(result)
 
 
 
