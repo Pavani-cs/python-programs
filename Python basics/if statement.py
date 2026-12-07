@@ -683,6 +683,22 @@ performance = int(input("enter performance:"))
 result = ("excellent" if performance >= 90 else "good" if performance >= 75 else "average" if performance >= 50 else "poor")
 print(result)
 
+# python pass statement
+age = 20
+if age < 18:
+    pass                   # pass is a null operation - nothing happens when it executes. It serves as s placeholder for future code during development, It put to avoid getting error.
+else:
+    print("Access granted")
 
+value = 50
+if value < 0:
+    print("negative value")
+elif value == 0:
+    pass
+else:
+    print("positive value")
 
-
+# Using pass with function
+def calculate_discount(price):
+    pass         # implement discount logic
+                 # function exists but doesn't do anything yet
