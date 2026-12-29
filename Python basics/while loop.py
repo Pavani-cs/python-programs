@@ -228,6 +228,94 @@ while i < num:
     b = c
     i += 1
 
+# continue statement
+i = 1
+while i <= 15:
+    if i == 7:
+         i += 1
+         continue
+    print(i,end=" ")
+    i += 1
+print()
+
+i = 1
+while i <= 10:
+    if i % 2 != 0:
+        i += 1
+        continue
+    print(i)
+    i += 1
+
+# skip multiples of 3
+i = 1
+while i <= 20:
+    if i % 3 == 0:
+        i += 1
+        continue
+    print(i)
+    i += 1
+
+#  skip divisible by 5
+i = 1
+while i <= 30:
+    if i % 5 == 0:
+        i += 1
+        continue
+    print(i)
+    i += 1
+
+# skip numbers between 5 and 10
+i = 1
+while i <= 20:
+    if i >= 5 and i <= 10:
+        i += 1
+        continue
+    print(i)
+    i += 1
+
+i = 1
+while i <= 10:
+    if i == 5 or i == 10:
+        i += 1
+        continue
+    print(i)
+    i += 1
+
+# break statement
+i = 2
+while i<=30:
+    if i == 20:
+        break
+    print(i,end=" ")
+    i += 2
+print()
+
+# stop when user enter 0
+while True:
+    num = int(input("enter num:"))
+    if num == 0:
+        break
+    print("you entered:",num)
+print("loop stopped")    
+
+# asking for num untill a negative is entered
+while True:
+    num = int(input("enter num: "))
+    if num < 0:
+        break
+    print("entered num:", num)
+print('Negative number entered. Loop stooped')
+
+# password
+correct_password="12"
+while True:
+    password = input("enter password:")
+    if password == correct_password:
+        print("Login successful")
+        break
+    else:
+        print("Incorrect password.")
+
 # ATM menu 
 balance = 5000
 while True:
@@ -236,34 +324,93 @@ while True:
     print("2. Deposit")
     print("3. Withdraw")
     print("4. Exit")
-
     choice = int(input("Enter your choice: "))
-
     if choice == 1:
         print("Your balance is:", balance)
-
     elif choice == 2:
         amount = int(input("Enter deposit amount: "))
         balance += amount
         print("Amount deposited successfully")
         print("Updated balance:", balance)
-
     elif choice == 3:
         amount = int(input("Enter withdrawal amount: "))
-
         if amount <= balance:
             balance -= amount
             print("Please collect your cash")
             print("Remaining balance:", balance)
         else:
             print("Insufficient balance")
-
     elif choice == 4:
         print("Thank you for using ATM")
         break
-
     else:
         print("Invalid choice")    
 
+i = 1
+while i <= 5:
+    print(i)
+    i += 1
+    if i == 5:
+        break
+else:
+    print("The while loop exhausted")
 
+# fibonacci number using if,elif,else
+terms = int(input("enter the term:"))
+a = 0
+b = 1
+count = 0
+if terms <= 0:
+    print("Please enter a valid integer")
+elif terms == 1:
+    print("Fibpnacci Sequence upto",terms,":")
+    print(a)
+else:
+    print("Fibonacci sequence:")
+    while count < terms:
+        print(a, end=" ")
+        c = a + b
+        a = b
+        b = c
+        count += 1
+    print()
+
+# Guess the number
+secret_num = 1
+while True:
+    guess = int(input("enter num:"))
+    if guess == secret_num:
+        print("correct! You guessed it.")
+        break
+    else:
+        print("wrong guess!")
+
+# Menu-driven calculator
+while True:
+    print("\n1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+    print("5. Exit")
+    choice = int(input("Enter your choice: "))
+    if choice == 5:
+        print("Calculator closed.")
+        break
+    elif choice < 1 or choice > 4:
+        print("Invalid choice.")
+        continue
+    num1 = int(input("Enter first number: "))
+    num2 = int(input("Enter second number: "))
+    if choice == 1:
+        print("Result =", num1 + num2)
+    elif choice == 2:
+        print("Result =", num1 - num2)
+    elif choice == 3:
+        print("Result =", num1 * num2)
+    elif choice == 4:
+        if num2 != 0:
+            print("Result =", num1 / num2)
+        else:
+            print("Cannot divide by zero.")
+    
 
